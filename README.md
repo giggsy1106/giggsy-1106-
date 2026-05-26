@@ -1,4 +1,4 @@
-# Hi, I'm Rahul Reddy Kota ⚡
+# Hi, I'm Rahul Reddy Kota 
 
 ### Data Analyst · ML Engineer · MS Data Science @ UMBC
 
